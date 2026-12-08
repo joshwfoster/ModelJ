@@ -7,8 +7,9 @@ prefactor 1, so the source map gtsrcmaps produces is the cube itself folded thro
 edisp_bins > 0) energy dispersion. Free the Prefactor to fit a normalization, or, as in the Model J analysis, take the
 gtmodel counts cube of each source map as a template and fit one coefficient per template and energy bin. The cubes
 carry 5 extra energy nodes on each side of 200 MeV to 2 TeV so that an exposure padded by edisp_bins = 5 is covered.
-The paths in the XML files are relative (mapcubes/, ext_templates/, extended_templates/): run from the release root or
-edit them.
+The paths in the XML files are relative (mapcubes/ for the Zenodo cubes, ext_templates/ for the converted radial sources,
+extended_templates/ for the FSSC templates of the 4FGL-DR4 release, which are not included here): run from the release
+root with those directories in place, or edit the paths.
 
 ## Two behaviours of gtsrcmaps (fermitools 2.5.1) on all-sky HEALPix counts cubes
 

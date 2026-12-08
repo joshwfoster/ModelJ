@@ -48,7 +48,9 @@ instead), and the dark matter templates of the halo analysis.
     xml/4FGL_DR4_sources.xml
                           the 7195 point and extended sources of 4FGL-DR4 (gll_psc_v35) with their catalog spectra. The 59
                           RadialDisk and RadialGaussian sources are given as SpatialMap templates (ext_templates/, see
-                          docs/USAGE_NOTES.md); the 22 catalog SpatialMap sources use the FSSC templates (extended_templates/)
+                          docs/USAGE_NOTES.md); the 22 catalog SpatialMap sources reference the FSSC templates of the
+                          4FGL-DR4 release (Extended_14years/Templates) as extended_templates/<file>: place or link that
+                          directory under that name
     galprop/              the GALPROP v56 GALDEF of the inverse Compton run and the H I and CO ring files it used
                           (GALPROP rbands format, 0.25 deg, ten planes)
     docs/USAGE_NOTES.md   how to fold the model with gtsrcmaps, and two fermitools 2.5.1 behaviours on HEALPix grids that
@@ -83,8 +85,8 @@ results XIII, A&A 571, A13. Dust: Planck 2016 results XLVIII (GNILC), A&A 596, A
 67, 75. Loop I geometry: Wolleben 2007, ApJ 664, 349, with the centres of Ackermann et al. 2014, ApJ 793, 64. Bubble
 boundary: Su, Slatyer and Finkbeiner 2010, ApJ 724, 1044, as distributed with NPTFit (Mishra-Sharma, Rodd and Safdi
 2017). Cosmic-ray model: Ackermann et al. 2012, ApJ 750, 3 (S_LZ_6R_30T_150C_2); GALPROP v56: Porter, Johannesson and
-Moskalenko 2017, ApJ 846, 67. Source catalog: 4FGL-DR4, Ballet et al. 2023 (arXiv:2307.12546), gll_psc_v35 and the
-Extended_14years templates of the FSSC. The construction follows the Fermi-LAT gll_iem_v07 technical note (Fermi-LAT
+Moskalenko 2017, ApJ 846, 67. Source catalog: 4FGL-DR4, Ballet et al. 2023 (arXiv:2307.12546), gll_psc_v35 and its
+Extended_14years templates (https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog/). The construction follows the Fermi-LAT gll_iem_v07 technical note (Fermi-LAT
 Collaboration 2019) except where [paper reference] says otherwise.
 
 ## Citation and licence
