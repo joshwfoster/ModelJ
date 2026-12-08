@@ -53,7 +53,6 @@ instead), and the dark matter templates of the halo analysis.
                           (GALPROP rbands format, 0.25 deg, ten planes)
     docs/USAGE_NOTES.md   how to fold the model with gtsrcmaps, and two fermitools 2.5.1 behaviours on HEALPix grids that
                           affect it
-    MANIFEST.tsv          sha256 of every file here and on Zenodo
 
 ## The intensity cubes
 
@@ -90,5 +89,5 @@ Collaboration 2019) except where [paper reference] says otherwise.
 
 ## Citation and licence
 
-Please cite [paper reference] and the Zenodo record [DOI]. Everything in this repository and in the Zenodo record is
-released under the MIT licence (LICENSE).
+Please cite [paper reference]. Everything in this repository and in the Zenodo record is released under the MIT
+licence (LICENSE).
