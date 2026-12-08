@@ -200,36 +200,6 @@
    <parameter free="0" name="Normalization" max="1000" min="0.0" scale="1" value="1.0"/>
   </spatialModel>
  </source>
- <source name="loop1_shell_a" type="DiffuseSource">
-  <spectrum type="PowerLaw" normPar="Prefactor">
-   <parameter free="1" name="Prefactor" max="1000000.0" min="0" scale="1.0" value="1.0"/>
-   <parameter free="0" name="Index" max="1" min="-1" scale="1" value="0"/>
-   <parameter free="0" name="Scale" max="500000" min="90.0" scale="1" value="100"/>
-  </spectrum>
-  <spatialModel type="MapCubeFunction" file="mapcubes/loop1_shell_a.fits">
-   <parameter free="0" name="Normalization" max="1000" min="0.0" scale="1" value="1.0"/>
-  </spatialModel>
- </source>
- <source name="loop1_shell_b" type="DiffuseSource">
-  <spectrum type="PowerLaw" normPar="Prefactor">
-   <parameter free="1" name="Prefactor" max="1000000.0" min="0" scale="1.0" value="1.0"/>
-   <parameter free="0" name="Index" max="1" min="-1" scale="1" value="0"/>
-   <parameter free="0" name="Scale" max="500000" min="90.0" scale="1" value="100"/>
-  </spectrum>
-  <spatialModel type="MapCubeFunction" file="mapcubes/loop1_shell_b.fits">
-   <parameter free="0" name="Normalization" max="1000" min="0.0" scale="1" value="1.0"/>
-  </spatialModel>
- </source>
- <source name="bubbles_flat" type="DiffuseSource">
-  <spectrum type="PowerLaw" normPar="Prefactor">
-   <parameter free="1" name="Prefactor" max="1000000.0" min="0" scale="1.0" value="1.0"/>
-   <parameter free="0" name="Index" max="1" min="-1" scale="1" value="0"/>
-   <parameter free="0" name="Scale" max="500000" min="90.0" scale="1" value="100"/>
-  </spectrum>
-  <spatialModel type="MapCubeFunction" file="mapcubes/bubbles_flat.fits">
-   <parameter free="0" name="Normalization" max="1000" min="0.0" scale="1" value="1.0"/>
-  </spatialModel>
- </source>
  <source name="ic_ring0" type="DiffuseSource">
   <spectrum type="PowerLaw" normPar="Prefactor">
    <parameter free="1" name="Prefactor" max="1000000.0" min="0" scale="1.0" value="1.0"/>

@@ -28,8 +28,9 @@ Both were found while building and folding Model J. They affect HEALPix binned a
    their faint parts are erased once the PSF no longer damps the high multipoles: from about 0.6 GeV for co_ring5,
    from 20 to 60 GeV for most affected components. In the ULTRACLEANVETO PSF3 selection of our analysis, at 1.6 to 2
    TeV, dnm_neg lost 89 percent of its counts in |l| <= 60, 10 <= |b| <= 60 deg, co_ring5 22 percent, ic_ring1 30
-   percent, ic_ring0 20 percent, hi_ring9 and ic_ring2 14 percent; 31 of 38 diffuse templates lost more than nothing.
-   Unaffected: bubbles_flat, loop1_shell_a and _b, hi_ring6, ic_ring6, the isotropic term and smooth halo profiles.
+   percent, ic_ring0 20 percent, hi_ring9 and ic_ring2 14 percent; 31 of the 38 diffuse templates of the analysis lost something.
+   Unaffected among the Model J components: hi_ring6 and ic_ring6; among the other templates of the analysis, the
+   Loop I shells, the Fermi bubbles, the isotropic term and smooth halo profiles.
    The workaround we used: fold map + P with gtsrcmaps, where P is a uniform pedestal large enough to keep the
    convolution positive, and subtract P times the fold of a uniform map (the convolution is linear apart from the
    clip); then set values below five times the single-precision noise of the pedestal to zero. For azimuthally
