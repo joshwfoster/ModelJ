@@ -9,8 +9,7 @@ normalizations are set by the data in each fit rather than frozen in advance, an
 Authors: Joshua W. Foster (University of Wisconsin-Madison), Kailash Raman, Nicholas L. Rodd, Benjamin R. Safdi and
 Eve Schoen (Lawrence Berkeley National Laboratory and Leinweber Institute for Theoretical Physics, UC Berkeley).
 
-Model J comprises 32 templates: 20 gas templates, 10 inverse Compton ring templates, and the Sun and Moon. This
-repository holds the 30 that do not depend on a data selection: the maps and spectra that define each component, the
+Model J comprises 32 templates: 20 gas templates, 10 inverse Compton ring templates, and the Sun and Moon. The Sun and Moon templates can be generated based on the data selection. This repository contains the maps and spectra that define the 30 included templates, the
 GALPROP inputs of the inverse Compton component, and fermitools source definitions. The full intensity cubes are on
 Zenodo (see "The intensity cubes"). Nothing here has been forward-folded through an instrument response, so the model
 can be used with any event class, event type and time range.
