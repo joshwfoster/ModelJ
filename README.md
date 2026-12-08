@@ -31,8 +31,8 @@ The construction of every component is described in [paper reference], section [
 
 Not included, because they depend on the data selection or are not part of the model: the isotropic component (use
 the official spectrum for the event class, e.g. iso_P8R3_ULTRACLEANVETO_V3_PSF3_v1.txt), the Sun and Moon (make them
-with gtsuntemp for the selection), the point and extended sources as folded counts (the source model is given as XML
-instead), and the dark matter templates of the halo analysis.
+with gtsuntemp for the selection), the point and extended sources (take them from the 4FGL-DR4 release, gll_psc_v35,
+which is what the Model J analysis used), and the dark matter templates of the halo analysis.
 
 ## Files
 
@@ -45,11 +45,6 @@ instead), and the dark matter templates of the halo analysis.
                           REFERENCE: the flat E^2 I = 4e-5 MeV cm^-2 s^-1 sr^-1 spectrum of the energy-independent maps
     xml/<component>.xml   one fermitools DiffuseSource (MapCubeFunction with a flat PowerLaw of prefactor 1) per component,
                           pointing at mapcubes/<component>.fits; xml/ModelJ_diffuse.xml holds all 33
-    xml/4FGL_DR4_sources.xml
-                          the 7195 point and extended sources of 4FGL-DR4 (gll_psc_v35) with their catalog spectra and
-                          spatial models; the 22 SpatialMap sources reference the FSSC templates of the 4FGL-DR4 release
-                          (Extended_14years/Templates) as extended_templates/<file>: place or link that directory under
-                          that name. See docs/USAGE_NOTES.md on the radial extended sources
     galprop/              the GALPROP v56 GALDEF of the inverse Compton run and the H I and CO ring files it used
                           (GALPROP rbands format, 0.25 deg, ten planes)
     docs/USAGE_NOTES.md   how to fold the model with gtsrcmaps, and two fermitools 2.5.1 behaviours on HEALPix grids that
@@ -71,11 +66,11 @@ line-of-sight integrals and exist only as cubes.
 ## Using the model
 
 For a fermitools binned analysis: build your counts cube, livetime cube and exposure for your selection (exposure
-padded by 5 energy bins on each side if you use energy dispersion), then run gtsrcmaps on xml/ModelJ_diffuse.xml and
-xml/4FGL_DR4_sources.xml (or on the per-component files, one source map per template, which is how Model J is meant
-to be fit: one free normalization per component and energy bin). Read docs/USAGE_NOTES.md first: on a HEALPix counts
-cube, gtsrcmaps of fermitools 2.5.1 misnormalizes small map templates by a constant factor and erases the faint sky of
-maps with sharp structure above a few GeV; both are documented there with the workarounds we used.
+padded by 5 energy bins on each side if you use energy dispersion), then run gtsrcmaps on xml/ModelJ_diffuse.xml (or on the
+per-component files, one source map per template, which is how Model J is meant to be fit: one free normalization
+per component and energy bin), together with your source model. Read docs/USAGE_NOTES.md first: on a HEALPix counts
+cube, gtsrcmaps of fermitools 2.5.1 erases the faint sky of maps with sharp structure above a few GeV, and it
+misnormalizes small map templates such as extended sources; both are documented there with the workarounds we used.
 
 ## Provenance
 
@@ -84,8 +79,7 @@ results XIII, A&A 571, A13. Dust: Planck 2016 results XLVIII (GNILC), A&A 596, A
 67, 75. Loop I geometry: Wolleben 2007, ApJ 664, 349, with the centres of Ackermann et al. 2014, ApJ 793, 64. Bubble
 boundary: Su, Slatyer and Finkbeiner 2010, ApJ 724, 1044, as distributed with NPTFit (Mishra-Sharma, Rodd and Safdi
 2017). Cosmic-ray model: Ackermann et al. 2012, ApJ 750, 3 (S_LZ_6R_30T_150C_2); GALPROP v56: Porter, Johannesson and
-Moskalenko 2017, ApJ 846, 67. Source catalog: 4FGL-DR4, Ballet et al. 2023 (arXiv:2307.12546), gll_psc_v35 and its
-Extended_14years templates (https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog/). The construction follows the Fermi-LAT gll_iem_v07 technical note (Fermi-LAT
+Moskalenko 2017, ApJ 846, 67. The construction follows the Fermi-LAT gll_iem_v07 technical note (Fermi-LAT
 Collaboration 2019) except where [paper reference] says otherwise.
 
 ## Citation and licence

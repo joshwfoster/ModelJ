@@ -7,20 +7,19 @@ prefactor 1, so the source map gtsrcmaps produces is the cube itself folded thro
 edisp_bins > 0) energy dispersion. Free the Prefactor to fit a normalization, or, as in the Model J analysis, take the
 gtmodel counts cube of each source map as a template and fit one coefficient per template and energy bin. The cubes
 carry 5 extra energy nodes on each side of 200 MeV to 2 TeV so that an exposure padded by edisp_bins = 5 is covered.
-The paths in the XML files are relative (mapcubes/ for the Zenodo cubes, extended_templates/ for the FSSC templates of
-the 4FGL-DR4 release, which are not included here): run from the release root with those directories in place, or edit
-the paths.
+The paths in the XML files are relative (mapcubes/ for the Zenodo cubes): run from the release root with that directory
+in place, or edit the paths.
 
 ## Two behaviours of gtsrcmaps (fermitools 2.5.1) on all-sky HEALPix counts cubes
 
 Both were found while building and folding Model J. They affect HEALPix binned analyses; we have not tested WCS grids.
 
 1. Small map templates are misnormalized by a constant factor. For a DiffuseSource whose SpatialMap or MapCube covers a
-   small region of the sky, gtsrcmaps returns the true counts multiplied by rfactor^2 (pi/180)^2, which at the default
-   rfactor = 2 is 1.2185e-3. Morphology and spectrum are correct. All-sky MapCubes fold correctly. The 59 radial
-   extended sources of xml/4FGL_DR4_sources.xml and the 22 FSSC SpatialMap sources are affected; multiply their source
-   maps by 1 / (4 (pi/180)^2) = 820.70, or check the folded counts of each against the integral of its catalog spectrum
-   times the exposure at its position, as we did.
+   small region of the sky (an extended source, for instance), gtsrcmaps returns the true counts multiplied by
+   rfactor^2 (pi/180)^2, which at the default rfactor = 2 is 1.2185e-3. Morphology and spectrum are correct. All-sky
+   MapCubes, so every Model J component, fold correctly. If you fold extended sources alongside Model J, multiply their
+   source maps by 1 / (4 (pi/180)^2) = 820.70, or check the folded counts of each against the integral of its catalog
+   spectrum times the exposure at its position, as we did.
 
 2. The faint sky of maps with sharp structure is set to zero above a few GeV. gtsrcmaps convolves a diffuse map with
    the PSF by spherical harmonics in single precision and, when the result rings below zero anywhere, sets every pixel
@@ -39,7 +38,7 @@ Both were found while building and folding Model J. They affect HEALPix binned a
 
 3. Analytic extended sources (RadialDisk, RadialGaussian) on a HEALPix cube are evaluated only inside a fixed footprint
    at every energy, so the PSF does not spread them at low energy: for the 0.53 deg disk FGES J1745.8-3028 the analytic
-   model has 7.8 times fewer counts than a map template at 200 MeV and agrees only above 20 GeV. The 59 such sources of
-   4FGL-DR4 keep their catalog shapes in xml/4FGL_DR4_sources.xml; for a HEALPix analysis we replaced each by a
-   SpatialMap image built from the catalog radius or sigma (gnomonic, 0.02 deg pixels or finer, unit integral per
-   steradian, as the catalog's own templates) with the spectrum unchanged.
+   model has 7.8 times fewer counts than a map template at 200 MeV and agrees only above 20 GeV. For the HEALPix
+   analysis with Model J we replaced each such 4FGL-DR4 source by a SpatialMap image built from the catalog radius or
+   sigma (gnomonic, 0.02 deg pixels or finer, unit integral per steradian, as the catalog's own templates), with the
+   spectrum unchanged.
