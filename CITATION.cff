@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "Model J: a Galactic diffuse emission model for Fermi-LAT analyses"
+message: "If you use Model J, please cite the paper and the Zenodo record of the intensity cubes."
+type: dataset
+license: MIT
+authors:
+  - family-names: Foster
+    given-names: Joshua W.
+    affiliation: "Department of Physics, University of Wisconsin-Madison, Madison, WI 53706, USA"
+  - family-names: Raman
+    given-names: Kailash
+    affiliation: "Theory Group, Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA; Leinweber Institute for Theoretical Physics, University of California, Berkeley, CA 94720, USA"
+  - family-names: Rodd
+    given-names: Nicholas L.
+    affiliation: "Theory Group, Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA; Leinweber Institute for Theoretical Physics, University of California, Berkeley, CA 94720, USA"
+  - family-names: Safdi
+    given-names: Benjamin R.
+    affiliation: "Theory Group, Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA; Leinweber Institute for Theoretical Physics, University of California, Berkeley, CA 94720, USA"
+  - family-names: Schoen
+    given-names: Eve
+    affiliation: "Theory Group, Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA; Leinweber Institute for Theoretical Physics, University of California, Berkeley, CA 94720, USA"
+version: 1.0.0
+date-released: FILL
+repository-code: https://github.com/joshwfoster/ModelJ
+identifiers:
+  - type: doi
+    value: FILL (Zenodo record of the intensity cubes)
+preferred-citation:
+  type: article
+  title: FILL
+  authors:
+    - family-names: Foster
+      given-names: Joshua W.
+    - family-names: Raman
+      given-names: Kailash
+    - family-names: Rodd
+      given-names: Nicholas L.
+    - family-names: Safdi
+      given-names: Benjamin R.
+    - family-names: Schoen
+      given-names: Eve
+  year: 2026
