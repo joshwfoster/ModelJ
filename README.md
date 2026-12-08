@@ -46,11 +46,10 @@ instead), and the dark matter templates of the halo analysis.
     xml/<component>.xml   one fermitools DiffuseSource (MapCubeFunction with a flat PowerLaw of prefactor 1) per component,
                           pointing at mapcubes/<component>.fits; xml/ModelJ_diffuse.xml holds all 33
     xml/4FGL_DR4_sources.xml
-                          the 7195 point and extended sources of 4FGL-DR4 (gll_psc_v35) with their catalog spectra. The 59
-                          RadialDisk and RadialGaussian sources are given as SpatialMap templates (ext_templates/, see
-                          docs/USAGE_NOTES.md); the 22 catalog SpatialMap sources reference the FSSC templates of the
-                          4FGL-DR4 release (Extended_14years/Templates) as extended_templates/<file>: place or link that
-                          directory under that name
+                          the 7195 point and extended sources of 4FGL-DR4 (gll_psc_v35) with their catalog spectra and
+                          spatial models; the 22 SpatialMap sources reference the FSSC templates of the 4FGL-DR4 release
+                          (Extended_14years/Templates) as extended_templates/<file>: place or link that directory under
+                          that name. See docs/USAGE_NOTES.md on the radial extended sources
     galprop/              the GALPROP v56 GALDEF of the inverse Compton run and the H I and CO ring files it used
                           (GALPROP rbands format, 0.25 deg, ten planes)
     docs/USAGE_NOTES.md   how to fold the model with gtsrcmaps, and two fermitools 2.5.1 behaviours on HEALPix grids that

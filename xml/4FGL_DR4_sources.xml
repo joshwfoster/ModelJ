@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<source_library title="4FGL-DR4 point and extended sources as fit with Model J">
+<source_library title="4FGL-DR4 point and extended sources">
  <source name="4FGL J1745.6-2859" ROI_Center_Distance="0.00" type="PointSource">
   <spectrum type="LogParabola" normPar="norm">
    <parameter free="1" name="norm" max="1000000.0" min="0" scale="1e-13" value="5.932918"/>
@@ -138,8 +138,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.1984549"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="4265.3237"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_11.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.528"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="266.4530"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-30.4750"/>
   </spatialModel>
  </source>
  <source name="4FGL J1752.3-2914" ROI_Center_Distance="1.47" type="PointSource">
@@ -2191,8 +2193,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.101620294"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="5804.31"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_186.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.39"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="270.3400"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-23.4400"/>
   </spatialModel>
  </source>
  <source name="4FGL J1759.5-2312" ROI_Center_Distance="6.59" type="PointSource">
@@ -3007,8 +3011,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.9423785"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="18367.541"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_255.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.3778888"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="271.1910"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-21.7350"/>
   </spatialModel>
  </source>
  <source name="4FGL J1755.6-2050" ROI_Center_Distance="8.48" type="PointSource">
@@ -3040,8 +3046,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.070555426"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="8676.774"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_258.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.37"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="271.4083"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-21.6117"/>
   </spatialModel>
  </source>
  <source name="4FGL J1713.2-3417" ROI_Center_Distance="8.68" type="PointSource">
@@ -3435,8 +3443,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.35560375"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="1202.0546"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_292.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.65"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="272.0500"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-20.4800"/>
   </spatialModel>
  </source>
  <source name="4FGL J1750.6-1906" ROI_Center_Distance="9.96" type="PointSource">
@@ -3641,8 +3651,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.008381"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="3079.6543"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_310.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="1.65"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="265.4090"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-39.2960"/>
   </spatialModel>
  </source>
  <source name="4FGL J1727.0-3835" ROI_Center_Distance="10.33" type="PointSource">
@@ -3874,8 +3886,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.2672215"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="4086.3015"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_330.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.5"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="272.5900"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-19.4300"/>
   </spatialModel>
  </source>
  <source name="4FGL J1714.0-2029" ROI_Center_Distance="11.13" type="PointSource">
@@ -4667,8 +4681,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.051235117"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="2803.1082"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_398.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.6"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="273.2900"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-17.6200"/>
   </spatialModel>
  </source>
  <source name="4FGL J1803.5-1639" ROI_Center_Distance="13.02" type="PointSource">
@@ -6445,8 +6461,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.05949024"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="14454.081"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_550.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.5630659778128645"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="276.1110"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-13.8390"/>
   </spatialModel>
  </source>
  <source name="4FGL J1830.1-1440" ROI_Center_Distance="17.64" type="PointSource">
@@ -6642,8 +6660,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.095357716"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="1608.3969"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_567.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.1921048630185067"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="246.7500"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-24.5310"/>
   </spatialModel>
  </source>
  <source name="4FGL J1804.0-1124" ROI_Center_Distance="18.12" type="PointSource">
@@ -7839,8 +7859,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.03067363"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="4582.0254"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_669.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.71756375"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="253.0550"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-46.5560"/>
   </spatialModel>
  </source>
  <source name="4FGL J1851.9-1522" ROI_Center_Distance="20.48" type="PointSource">
@@ -8036,8 +8058,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.1104321"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="4578.595"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_686.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.33440107"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="253.8830"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-47.6320"/>
   </spatialModel>
  </source>
  <source name="4FGL J1812.2-0856" ROI_Center_Distance="21.01" type="PointSource">
@@ -8380,8 +8404,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.8845031"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="17089.057"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_715.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.072867361834606"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="250.1800"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-46.5300"/>
   </spatialModel>
  </source>
  <source name="4FGL J1808.1-5013" ROI_Center_Distance="21.63" type="PointSource">
@@ -8912,8 +8938,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.10912175"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="4384.545"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_760.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.13874404"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="249.0790"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-47.5230"/>
   </spatialModel>
  </source>
  <source name="4FGL J1613.5-4225" ROI_Center_Distance="22.89" type="PointSource">
@@ -9107,8 +9135,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.0962634"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="6483.397"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_777.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.15235902929053982"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="278.6400"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-8.7800"/>
   </spatialModel>
  </source>
  <source name="4FGL J1658.5-5034" ROI_Center_Distance="23.33" type="PointSource">
@@ -9152,8 +9182,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.024658047"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="8056.4805"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_781.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.6103676"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="248.2590"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-47.7700"/>
   </spatialModel>
  </source>
  <source name="4FGL J1923.5-2104" ROI_Center_Distance="23.48" type="PointSource">
@@ -9256,8 +9288,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.8509393"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="17756.465"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_790.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.25622502"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="247.9220"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-47.9400"/>
   </spatialModel>
  </source>
  <source name="4FGL J1623.0-4624" ROI_Center_Distance="23.73" type="PointSource">
@@ -9618,8 +9652,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.9537395"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="5200.539"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_821.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.4835743103569307"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="260.8850"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-5.0320"/>
   </spatialModel>
  </source>
  <source name="4FGL J1617.3-1513" ROI_Center_Distance="24.59" type="PointSource">
@@ -9700,8 +9736,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.094490446"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="4219.338"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_828.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.2136505"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="278.5310"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-7.1100"/>
   </spatialModel>
  </source>
  <source name="4FGL J1836.8-0727" ROI_Center_Distance="24.70" type="PointSource">
@@ -9953,8 +9991,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.0301476"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="6318.5605"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_850.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.5347692"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="279.1430"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-6.8660"/>
   </spatialModel>
  </source>
  <source name="4FGL J1907.7-1232" ROI_Center_Distance="25.20" type="PointSource">
@@ -10020,8 +10060,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.050542276"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="7823.7314"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_856.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.52346975"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="279.7450"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-7.0670"/>
   </spatialModel>
  </source>
  <source name="4FGL J1722.8-0418" ROI_Center_Distance="25.29" type="PointSource">
@@ -11191,8 +11233,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.22810669"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="2592.46"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_956.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.32"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="280.2100"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-4.8900"/>
   </spatialModel>
  </source>
  <source name="4FGL J1656.4-0410" ROI_Center_Distance="27.44" type="PointSource">
@@ -11248,8 +11292,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.0167778"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="8761.258"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_961.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.32"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="244.0600"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-50.9100"/>
   </spatialModel>
  </source>
  <source name="4FGL J1931.3-1556" ROI_Center_Distance="27.59" type="PointSource">
@@ -11478,8 +11524,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.120771"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="3285.1572"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_981.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.696"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="250.5380"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-54.4770"/>
   </spatialModel>
  </source>
  <source name="4FGL J1840.0-0411" ROI_Center_Distance="27.97" type="PointSource">
@@ -11662,8 +11710,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.10621263"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="14616.98"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_997.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.42"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="243.8300"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-51.7800"/>
   </spatialModel>
  </source>
  <source name="4FGL J1534.3-3312" ROI_Center_Distance="28.31" type="PointSource">
@@ -13224,8 +13274,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.077322766"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="2898.4988"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1132.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.52251077"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="238.4560"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-53.4260"/>
   </spatialModel>
  </source>
  <source name="4FGL J2013.0-3828" ROI_Center_Distance="31.83" type="PointSource">
@@ -14087,8 +14139,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.099689536"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="2262.932"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1206.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.63"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="283.1000"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="0.6300"/>
   </spatialModel>
  </source>
  <source name="MSH 15-56 SNR" ROI_Center_Distance="33.66" type="DiffuseSource">
@@ -15340,8 +15394,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.0279737"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="9489.75"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1314.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.6129393"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="284.4490"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="2.7740"/>
   </spatialModel>
  </source>
  <source name="4FGL J1544.3-0649" ROI_Center_Distance="36.19" type="PointSource">
@@ -15419,8 +15475,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.1106498"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="173796.17"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1321.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.4"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="233.5000"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-57.2000"/>
   </spatialModel>
  </source>
  <source name="4FGL J2034.8-4200" ROI_Center_Distance="36.36" type="PointSource">
@@ -16976,8 +17034,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.837316"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="8074.834"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1455.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.243"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="228.5710"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-59.1630"/>
   </spatialModel>
  </source>
  <source name="4FGL J1722.7+1014" ROI_Center_Distance="39.63" type="PointSource">
@@ -18249,8 +18309,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.7453057"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="12053.343"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1565.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.36234546"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="226.9840"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-62.4670"/>
   </spatialModel>
  </source>
  <source name="4FGL J1459.5-6053" ROI_Center_Distance="42.09" type="PointSource">
@@ -18867,8 +18929,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.16942625"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="1352.0698"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1618.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.8545354251512886"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="225.2540"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-63.1790"/>
   </spatialModel>
  </source>
  <source name="4FGL J1421.1-4614" ROI_Center_Distance="43.13" type="PointSource">
@@ -18912,8 +18976,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.2013872"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="4195.5376"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1622.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.6"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="287.1600"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="9.2600"/>
   </spatialModel>
  </source>
  <source name="4FGL J2046.1-1626" ROI_Center_Distance="43.19" type="PointSource">
@@ -20457,8 +20523,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.046113"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="29309.625"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1756.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.123"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="215.0820"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-60.7820"/>
   </spatialModel>
  </source>
  <source name="4FGL J1419.2-6029" ROI_Center_Distance="46.40" type="PointSource">
@@ -21335,8 +21403,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.0452181"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="4889.7173"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1832.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.73313695"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="212.2940"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-61.3530"/>
   </spatialModel>
  </source>
  <source name="4FGL J1744.4+1851" ROI_Center_Distance="47.87" type="PointSource">
@@ -22652,8 +22722,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.456388"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="48356.613"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_1946.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.405"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="208.8020"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-64.3450"/>
   </spatialModel>
  </source>
  <source name="4FGL J1349.5-6206c" ROI_Center_Distance="50.27" type="PointSource">
@@ -23498,8 +23570,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.163182"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="5875.683"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_2020.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.145734723669212"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="291.3100"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="16.3000"/>
   </spatialModel>
  </source>
  <source name="4FGL J1347.1-2959" ROI_Center_Distance="51.30" type="PointSource">
@@ -25888,8 +25962,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.7921019"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="13706.095"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_2228.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.15898333491186764"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="195.7500"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-63.2000"/>
   </spatialModel>
  </source>
  <source name="4FGL J1302.5-6236c" ROI_Center_Distance="55.74" type="PointSource">
@@ -28885,8 +28961,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.11084776"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="3240.4412"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_2489.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.3318786"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="183.3500"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-62.6770"/>
   </spatialModel>
  </source>
  <source name="4FGL J1216.8-5955" ROI_Center_Distance="61.37" type="PointSource">
@@ -30588,8 +30666,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.9126941"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="3727.8909"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_2636.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.76"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="182.1300"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-52.7300"/>
   </spatialModel>
  </source>
  <source name="4FGL J1258.8-2219" ROI_Center_Distance="64.01" type="PointSource">
@@ -32918,8 +32998,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.0294638"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="20952.146"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_2839.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.10002701488205006"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="169.7700"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-61.4500"/>
   </spatialModel>
  </source>
  <source name="4FGL J0224.0-7941" ROI_Center_Distance="67.83" type="PointSource">
@@ -33788,8 +33870,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.07756167"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="7030.194"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_2914.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="1.267"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="167.3620"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-61.2590"/>
   </spatialModel>
  </source>
  <source name="4FGL J2332.1-4118" ROI_Center_Distance="68.96" type="PointSource">
@@ -33810,8 +33894,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.07796461"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="3695.6594"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_2916.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.65"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="298.6000"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="32.8700"/>
   </spatialModel>
  </source>
  <source name="4FGL J1256.2-1146" ROI_Center_Distance="68.99" type="PointSource">
@@ -36953,8 +37039,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.049859274"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="5546.878"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_3189.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="2.4649856"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="159.0940"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-58.5630"/>
   </spatialModel>
  </source>
  <source name="4FGL J1225.4-1550" ROI_Center_Distance="73.87" type="PointSource">
@@ -38105,8 +38193,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.1447036"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="14465.838"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_3290.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.27790734"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="155.8280"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-57.7940"/>
   </spatialModel>
  </source>
  <source name="4FGL J1304.6+0539" ROI_Center_Distance="75.75" type="PointSource">
@@ -39922,8 +40012,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.058660526"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="7561.6675"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_3448.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.63"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="305.2700"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="40.5200"/>
   </spatialModel>
  </source>
  <source name="4FGL J0601.3-7238" ROI_Center_Distance="78.32" type="PointSource">
@@ -40594,8 +40686,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.031533808"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="2096.348"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_3506.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="1.9872916863983454"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="307.1700"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="41.1700"/>
   </spatialModel>
  </source>
  <source name="4FGL J1521.8+4338" ROI_Center_Distance="79.76" type="PointSource">
@@ -46656,8 +46750,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.24185748"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="941.485"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_4036.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.83"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="311.2410"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="50.4890"/>
   </spatialModel>
  </source>
  <source name="4FGL J0113.1-3553" ROI_Center_Distance="88.83" type="PointSource">
@@ -49825,8 +49921,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.8055329"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="7189.027"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_4314.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.9777619"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="132.9870"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="-46.3420"/>
   </spatialModel>
  </source>
  <source name="4FGL J0537.7-5717" ROI_Center_Distance="93.68" type="PointSource">
@@ -53547,8 +53645,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.2070878"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="1567.4227"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_4640.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.7220493127247323"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="322.4840"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="58.5580"/>
   </spatialModel>
  </source>
  <source name="4FGL J2015.4+6556" ROI_Center_Distance="99.20" type="PointSource">
@@ -57904,8 +58004,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="1.7325766"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="22585.078"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_5024.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.25"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="336.6800"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="60.8800"/>
   </spatialModel>
  </source>
  <source name="4FGL J2241.9+5729" ROI_Center_Distance="106.26" type="PointSource">
@@ -57985,8 +58087,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.19445063"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="1054.6844"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_5031.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.6160604227834872"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="332.1130"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="64.7240"/>
   </spatialModel>
  </source>
  <source name="4FGL J2225.2+6146" ROI_Center_Distance="106.56" type="PointSource">
@@ -58630,8 +58734,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.078601584"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="6542.747"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_5087.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="1.0466402881697954"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="346.0090"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="54.1060"/>
   </spatialModel>
  </source>
  <source name="4FGL J0156.6-1758" ROI_Center_Distance="107.48" type="PointSource">
@@ -59804,8 +59910,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.04390783"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="3295.43"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_5190.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.248772"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="345.4940"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="58.9200"/>
   </spatialModel>
  </source>
  <source name="4FGL J1346.3+7227" ROI_Center_Distance="109.26" type="PointSource">
@@ -70950,8 +71058,10 @@
    <parameter free="1" name="Index" max="10" min="0" scale="-1" value="2.2193415"/>
    <parameter free="0" name="Scale" max="500000" min="100" scale="1" value="27681.287"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_6169.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.02980937529597518"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="31.4040"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="64.8280"/>
   </spatialModel>
  </source>
  <source name="4FGL J0945.2+5200" ROI_Center_Distance="130.71" type="PointSource">
@@ -72164,8 +72274,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.25195885"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="1700.7747"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_6276.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialDisk">
+   <parameter free="0" name="Radius" max="10" min="0" scale="1" value="0.8"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="35.3600"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="62.6900"/>
   </spatialModel>
  </source>
  <source name="4FGL J0617.7-1715" ROI_Center_Distance="133.09" type="PointSource">
@@ -78218,8 +78330,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.05299675"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="7166.976"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_6806.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.9002431339384505"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="66.4250"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="55.3710"/>
   </spatialModel>
  </source>
  <source name="4FGL J0512.8+5821" ROI_Center_Distance="150.11" type="PointSource">
@@ -79291,8 +79405,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.23017655"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="942.49115"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_6900.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="2.298634050600753"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="99.8600"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="6.9300"/>
   </spatialModel>
  </source>
  <source name="4FGL J0425.1+4919" ROI_Center_Distance="154.55" type="PointSource">
@@ -82151,8 +82267,10 @@
    <parameter free="1" name="beta" max="10" min="-5" scale="1" value="0.12392377"/>
    <parameter free="0" name="Eb" max="500000" min="10" scale="1" value="4535.162"/>
   </spectrum>
-  <spatialModel type="SpatialMap" file="ext_templates/Source_7148.fits" map_based_integral="true">
-   <parameter free="0" name="Prefactor" max="1000" min="0.001" scale="1" value="1"/>
+  <spatialModel type="RadialGaussian">
+   <parameter free="0" name="Sigma" max="10" min="0" scale="1" value="0.1788562517758511"/>
+   <parameter free="0" name="RA" max="360.0" min="-360.0" scale="1.0" value="94.3100"/>
+   <parameter free="0" name="DEC" max="90.0" min="-90.0" scale="1.0" value="22.5800"/>
   </spatialModel>
  </source>
  <source name="4FGL J0505.8+3322" ROI_Center_Distance="170.43" type="PointSource">

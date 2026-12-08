@@ -7,9 +7,9 @@ prefactor 1, so the source map gtsrcmaps produces is the cube itself folded thro
 edisp_bins > 0) energy dispersion. Free the Prefactor to fit a normalization, or, as in the Model J analysis, take the
 gtmodel counts cube of each source map as a template and fit one coefficient per template and energy bin. The cubes
 carry 5 extra energy nodes on each side of 200 MeV to 2 TeV so that an exposure padded by edisp_bins = 5 is covered.
-The paths in the XML files are relative (mapcubes/ for the Zenodo cubes, ext_templates/ for the converted radial sources,
-extended_templates/ for the FSSC templates of the 4FGL-DR4 release, which are not included here): run from the release
-root with those directories in place, or edit the paths.
+The paths in the XML files are relative (mapcubes/ for the Zenodo cubes, extended_templates/ for the FSSC templates of
+the 4FGL-DR4 release, which are not included here): run from the release root with those directories in place, or edit
+the paths.
 
 ## Two behaviours of gtsrcmaps (fermitools 2.5.1) on all-sky HEALPix counts cubes
 
@@ -38,6 +38,8 @@ Both were found while building and folding Model J. They affect HEALPix binned a
    gtmodel.
 
 3. Analytic extended sources (RadialDisk, RadialGaussian) on a HEALPix cube are evaluated only inside a fixed footprint
-   at every energy, so the PSF does not spread them at low energy. That is why the 59 such sources of 4FGL-DR4 are
-   given here as SpatialMap templates (ext_templates/, gnomonic images built from the catalog radius or sigma with unit
-   integral per steradian, as the catalog's own templates). Their spectra are unchanged.
+   at every energy, so the PSF does not spread them at low energy: for the 0.53 deg disk FGES J1745.8-3028 the analytic
+   model has 7.8 times fewer counts than a map template at 200 MeV and agrees only above 20 GeV. The 59 such sources of
+   4FGL-DR4 keep their catalog shapes in xml/4FGL_DR4_sources.xml; for a HEALPix analysis we replaced each by a
+   SpatialMap image built from the catalog radius or sigma (gnomonic, 0.02 deg pixels or finer, unit integral per
+   steradian, as the catalog's own templates) with the spectrum unchanged.
