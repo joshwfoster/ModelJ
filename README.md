@@ -45,14 +45,20 @@ sources of 4FGL-DR4 (gll_psc_v35), and the dark matter templates.
                           pointing at mapcubes/<component>.fits; xml/ModelJ_diffuse.xml holds all 30
     galprop/              the GALPROP v56 GALDEF of the inverse Compton run and the H I and CO ring files it used
                           (GALPROP rbands format, 0.25 deg, ten planes)
+    get_mapcubes.py       downloads the intensity cubes from Zenodo into mapcubes/ (see below)
 
 ## The intensity cubes
 
 Every component is also available as an intensity cube in the format gtsrcmaps reads: all-sky Galactic CAR grid of
 0.125 deg (2880 x 1440, pixel centers at l = 180 - 0.125 (i + 1/2), b = -90 + 0.125 (j + 1/2)), 51 energy nodes from 63.2
 MeV to 6.32 TeV (10 per decade, the 40 bins of 200 MeV to 2 TeV plus 5 on each side for energy dispersion) in an ENERGIES
-extension, float32, photon cm^-2 s^-1 sr^-1 MeV^-1. The 30 cubes (25 GB) are the Zenodo record [DOI]. Place them under
-mapcubes/ next to xml/ and the XML files resolve.
+extension, float32, photon cm^-2 s^-1 sr^-1 MeV^-1. The 30 cubes (25 GB) are the Zenodo record [DOI]. Running
+
+    python get_mapcubes.py
+
+from this directory downloads them into mapcubes/, where the XML files expect them, and verifies each against the
+record's checksum; a cube already present and intact is skipped, so the script can be rerun after an interruption.
+Name components to fetch only some of them (python get_mapcubes.py ic_ring5 hi_hvc), or use --list to see the record.
 
 The 20 gas cubes are exactly the product of the map and spectrum given here: the HEALPix map interpolated bilinearly
 onto the CAR grid (negative interpolants set to zero), times the column factor, times q(E). The 10 inverse Compton cubes
