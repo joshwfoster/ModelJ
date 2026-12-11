@@ -85,5 +85,5 @@ Collaboration 2019) except where [paper reference] says otherwise.
 
 ## Citation and license
 
-Please cite [paper reference]. Everything in this repository and in the Zenodo record is released under the MIT
-license (LICENSE).
+Please cite [(http://arxiv.org/abs/2612.15648)]. Everything in this repository and in the Zenodo record is released under the MIT
+license (https://opensource.org/license/MIT).
